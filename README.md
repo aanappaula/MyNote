@@ -1,4 +1,8 @@
-# mynote
+# MyNote
+Sistema de gerenciador de tarefas. Trabalho desenvolvido para a disciplina Fábrica de Software. <br><br>
+**Aluna:** Ana Paula de Souza
+
+**Link do repositório do github:** https://github.com/aanappaula/MyNote.git
 
 This template should help get you started developing with Vue 3 in Vite.
 
